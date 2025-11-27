@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amplop Surat</title>
+  <link rel="stylesheet" href="baruu.css">
+</head>
+<body>
+
+  <div class="scene">
+    <div id="envelope" class="envelope" aria-label="Amplop, klik untuk membuka">
+     <div class="envelope">
+  <div class="flap"></div>
+  <div class="ribbon"></div> <!-- pita di tengah -->
+  <div class="letter">
+        <h2>HALOOO KEMALLLLL</h2>
+        <p>
+          how are u? and how ur felling today? semoga baik baik aja yaa.<br/>
+          terus semangat ya dan terus berusaha untuk cita" kamu. oh iya, aku abis belajar coding tau makanya aku bikin ini<br/>
+          proud of u mal🤩.<br/> 
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgm" preload="auto">
+    <source src="lagu xxl.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const envelope = document.getElementById('envelope');
+    const bgm = document.getElementById('bgm');
+
+    envelope.addEventListener('click', async () => {
+      envelope.classList.toggle('open');
+      try {
+        await bgm.play();
+      } catch (e) {
+        console.log("Audio tidak bisa autoplay, klik lagi untuk play.");
+      }
+    });
+  </script>
+</body>
+</html>
